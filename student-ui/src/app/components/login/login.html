@@ -1,0 +1,21 @@
+<div class="login-container">
+  <h2>Student Management Login</h2>
+
+  <p class="error" *ngIf="error()">{{ error() }}</p>
+
+  <input
+    type="email"
+    placeholder="Email"
+    [ngModel]="email()"
+    (ngModelChange)="email.set($event)"
+  />
+
+  <input
+    type="password"
+    placeholder="Password"
+    [ngModel]="password()"
+    (ngModelChange)="password.set($event)"
+  />
+
+  <button (click)="login()">Login</button>
+</div>
